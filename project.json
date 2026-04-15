@@ -1,0 +1,22 @@
+{
+  "overview": "A modern, responsive homepage for Kaushiki Cricket Ground — a premier cricket facility in Ramnagar, Nainital. Features hero section, coach profiles, facilities showcase, academy preview, booking CTA, and contact section with cricket-themed green + dark design.",
+  "features": [
+    "Hero section with cricket ground background and Book Now CTA",
+    "About section with location and highlights",
+    "Coach profiles for BCCI & ICC certified coaches",
+    "Facilities showcase (pitch, nets, parking, greenery)",
+    "Academy section preview",
+    "Booking call-to-action",
+    "Contact section with map placeholder",
+    "Mobile responsive design"
+  ],
+  "category": "sports",
+  "tags": [
+    "cricket",
+    "sports",
+    "homepage",
+    "responsive",
+    "landing-page"
+  ],
+  "last_updated": "2026-04-15T06:03:05.111Z"
+}
